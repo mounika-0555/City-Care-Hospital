@@ -1,0 +1,48 @@
+ <!DOCTYPE html>
+<html>
+<head>
+    <title>City Care Hospital</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+<header class="hospital-header">
+    <h1 >🏥 CITY CARE HOSPITAL</h1>
+    <br>
+    <p >Advanced Care | Trusted Doctors | 24/7 Service</p>
+</header>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="Services.html">Services</a>
+    <a href="Doctors.html">Doctors</a>
+    <a href="Appoinment.html">Appoinment</a>
+    <a href="Success.html"></a>
+    
+</nav>
+
+<section id="contact">
+    <h2>Book Appointment</h2>
+    <form id="appointmentForm">
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <textarea rows="4" placeholder="Describe your problem" required></textarea>
+        <button type="submit">Submit Appointment</button>
+    </form>
+</section>
+
+<script>
+document.getElementById("appointmentForm").addEventListener("submit", function(event) {
+    event.preventDefault(); // prevent default form submission
+
+    if (this.checkValidity()) {
+        // Redirect to success page
+        window.location.href = "Success.html";
+    }
+});
+</script>
+<footer>
+    <p> City Care Hospital </p>
+</footer>
+
+</body>
+</html>
